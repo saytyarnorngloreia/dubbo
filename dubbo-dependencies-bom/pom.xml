@@ -89,7 +89,7 @@
   <properties>
     <!-- Common libs -->
     <!-- <spring_version>4.3.30.RELEASE</spring_version> -->
-    <spring_version>5.3.39</spring_version>
+    <spring_version>6.2.8</spring_version>
     <spring_boot_version>2.7.18</spring_boot_version>
     <spring_security_version>5.8.16</spring_security_version>
     <javassist_version>3.30.2-GA</javassist_version>
@@ -101,7 +101,7 @@
     <httpcore_version>4.4.16</httpcore_version>
     <fastjson_version>1.2.83_noneautotype</fastjson_version>
     <fastjson2_version>2.0.56</fastjson2_version>
-    <zookeeper_version>3.7.2</zookeeper_version>
+    <zookeeper_version>3.8.4</zookeeper_version>
     <curator_version>5.8.0</curator_version>
     <curator_test_version>2.12.0</curator_test_version>
     <hessian_version>4.0.66</hessian_version>
